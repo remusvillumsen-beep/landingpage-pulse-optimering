@@ -50,26 +50,6 @@ h1, h2, h3 {
     height: auto;
 }
 
-.search-tools {
-    display: flex;
-    align-items: flex-end;
-  position: absolute;
-  right: 30px;
-  top: 50%;
-  gap: 20px;
-}
-
-.search-tools img {
-  display: block;
-  width: 30px;
-  height: 30px;
-  object-fit: contain;
-}
-
-.search-tools :hover{
-transform: scale(1.03);
-}
-
 #menu {
     display: flex;
     justify-content: space-around;
