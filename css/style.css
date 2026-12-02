@@ -10,7 +10,7 @@
   --black: #0A0E14;
   --softIvory: #FAF9F5;
   --athleticNavy: #263B52;
-  --neutralGret:#D9DADD;
+  --neutralGrey:#D9DADD;
   --steelGrey: #777D85;
   --deepBlue: #0756A8;
   --cyanBlue: #00B4D8;
@@ -47,8 +47,8 @@ body {
 #pulse-logo {
     position: absolute;
     margin-top: 10px; 
-    margin-left: 20px;
-    width: 200px;
+    margin-left: 25px;
+    width: 170px;
     height: auto;
 }
 
@@ -64,11 +64,61 @@ body {
 }
 
 .header-icons img{
-
-width: 2.75em;rem;
-height: 2.75rem;
-object-fit:contain;
+  width: 3rem;
+  height: 3rem;
+  object-fit:contain;
 }
+
+/* søgefeltet*/
+
+.search-bar{
+  position:absolute;
+  left:50%;
+  transform: translateX(-50%);
+}
+
+.search-form {
+  display:flex;
+  flex-direction: row-reverse;
+  align-items:center;
+  width: 22rem;
+  height: 2.5rem;
+  overflow:hidden;
+  background: white;
+  border: 1px solid var(--neutralGrey);
+  border-radius: 999rem;
+}
+
+.search-form input{
+  flex: 1;
+  min-width:0;
+  height: 100%;
+  border:0;
+  outline:none;
+  padding: 0 1rem;
+  background: transparent;
+}
+
+.search-form button{
+  width: 3rem;
+  height: 3rem;
+  border:0;
+  border-radius: 50%;
+  background: transparent;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  cursor:pointer;
+}
+
+.search-form button img{
+  width: 1.5rem;
+  height: 1.5rem;
+  object-fit: contain;
+}
+
+
+/*------    NAVIGATIONS MENU------*/
 
 #menu {
     display: flex;
@@ -92,6 +142,9 @@ object-fit:contain;
     text-decoration: underline;
     font-size: 17px;
 }
+
+
+
 
 /*---------------*/
 /* HERO SECTION */
