@@ -34,7 +34,7 @@ body {
 
 #header-top {
     position: relative;
-    height: 95px;
+    height: 6rem;
     background-color: var(--softIvory);
     background-image: url("../img/pulse-core-vector-shapes.svg");
     background-repeat: no-repeat;
@@ -46,9 +46,9 @@ body {
 
 #pulse-logo {
     position: absolute;
-    margin-top: 10px; 
-    margin-left: 25px;
-    width: 170px;
+    margin-top: 0.5rem; 
+    margin-left: 1.5rem;
+    width: 11rem;
     height: auto;
 }
 
@@ -116,6 +116,7 @@ body {
   height: 1.5rem;
   object-fit: contain;
 }
+
 
 
 /*------    NAVIGATIONS MENU------*/
