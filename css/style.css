@@ -126,7 +126,7 @@ body {
     justify-content: space-around;
     align-items: center;
     margin: 0;
-    padding: 9px;
+    padding: 0.75rem;
     list-style: none;
     background-color: var(--athleticNavy);
 }
@@ -135,17 +135,13 @@ body {
     color: white;
     font-weight: bold;
     text-decoration: none;
-    font-size: medium;
-
+    font-size: 1rem;
 }
 
 #menu a:hover {
-    text-decoration: underline;
-    font-size: 17px;
+    color:var(--electricLime);
+    font-size: 1.05rem;
 }
-
-
-
 
 /*---------------*/
 /* HERO SECTION */
