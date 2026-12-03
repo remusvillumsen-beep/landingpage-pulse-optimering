@@ -593,15 +593,16 @@ filter: brightness(1.5);
 }
 
 
+
 /* BRUGER ANMELDELSER*/
 
 .review-section{
-max-width: 1300px;
-    padding: 0 60px;
+    padding: 20px 90px;
     margin: 0 auto 60px auto;
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 3rem;
+  row-gap: 48px;
 }
   
 
@@ -610,7 +611,8 @@ max-width: 1300px;
 
   display: flex;
   align-items: center;
-  justify-content: space-between;   
+  justify-content: space-between;
+  gap: 48px;
 }
 
 /* Trustpilot billede */
@@ -628,15 +630,14 @@ height: 60px;
 /* Overskrift */
 
 .review-section h3 {
-    order: 1;
     margin-bottom: 5px;
     font-size: 20px;
     gap: 8px;
     display: flex;
     align-items: center;
     text-decoration: underline;
-    color: var(--green);
-    font-weight: 700;
+    color: var(--deepGreen);
+    font-weight: 600;
 }
 
 .review-section h3 img {
@@ -648,38 +649,49 @@ height: 60px;
 /* Hver anmeldelse */
 
 .review-section article {
+  display: flex;
+  flex-direction: column;
+  min-height: 24rem;
   background-color: #FFFFFF;
   border-radius: 20px;
   padding: 30px;
   border: 1px solid rgba(17, 17, 17, 0.08);
+  box-shadow: 0 0.5rem 1.5rem rgba(10, 14, 20, 0.18);
 }
 
 /* Stjernerne */
 
 .stars {
-    margin-bottom: 16px;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 0.25rem;
+    margin-bottom: 2.5rem;
 }
 
 /* Hver enkelt stjerne */
 
 .review-section .stars img {
-  width: 30px;
-  height: 30px;
-  display: inline-block;
-  margin-right: 2px;
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 2rem;
+  display: block;
 }
 
 /* Teksten under stjernerne */
+
 .review-section article p:not(.stars) {
-  font-size: 15px;
+  font-size: 1.1rem;
+  font-weight: 500;
   color: var(--black);
   margin-bottom: 16px;
-  line-height: 1.5;
+  line-height: 2.25;
 }
 
 .review-section article strong {
+  margin-top: auto;
   font-size: 13px;
-  color: var(--grey);
+  color: var(--steelGrey);
   font-weight: 600;
 }
 
