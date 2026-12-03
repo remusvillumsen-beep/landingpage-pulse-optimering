@@ -17,7 +17,6 @@
   --deepGreen: #08785D;
   --freshMint: #00C98D;
   --electricLime: #98FC00;
-  --burntOrange: #E85D26;
 }
 
 
@@ -25,17 +24,6 @@ body {
   background: var(--softIvory);
   color: var(--black);
   font-family: montserrat, sans-serif;
-  margin: 0;
-  width: 100%;
-  padding: 0%
-}
-
-header,
-main,
-footer {
-    width: 100%;
-    max-width: none; 
-    margin-inline: auto;
 }
 
 /*-----------*/
@@ -184,7 +172,7 @@ header{
     object-fit: cover;
     z-index: 0;
     opacity: 0.9;
-    filter: blur(0.2) saturate(0.8) brightness(1.2);
+    filter: blur(0.2rem) saturate(0.8) brightness(1.2);
 }
 
   .hero-overlay {
@@ -239,13 +227,6 @@ header{
     color: var(--softIvory);
 }
 
-.hero-content .pulse-text,
-.hero-content .price,
-.hero-content #cta-button {
-    position: relative;
-    z-index: 2;
-}
-
 /* Billedet med de tre ure */
 .hero-watches {
   position: absolute;
@@ -270,9 +251,27 @@ header{
     transition: transform 0.6s ease, filter 0.6s ease;
 }
 
+  .hero-watches img:nth-child(2) {
+    animation-delay: -1s;
+  }
+
+  .hero-watches img:nth-child(3) {
+    animation-delay: -2s;
+  }
+
 .hero-watches img:hover {
     filter: drop-shadow(0 0.2rem 0.3rem var(--deepBlue));
 }
+
+  @keyframes float-watch {
+    0%, 100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-0.7rem);
+    }
+  }
 
 /*CTA KNAP*/
 
@@ -302,6 +301,7 @@ header{
 
 .features-intro{
   margin-bottom: 2.5rem;
+  width: 100%;
 }
 
 .features-intro h2{
@@ -330,9 +330,6 @@ header{
   object-fit: contain;
 }
 
-.features-intro{
-  width: 100%;
-}
 .feature-carousel {
     display: flex;
     flex-direction: row;
@@ -385,7 +382,7 @@ header{
     border-radius: 50px;
     background-color: #D9D9D9;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: width 0.3s ease, background-color 0.3s ease;
 }
 
 .features-navigation button[aria-current="true"] {
@@ -395,53 +392,176 @@ header{
 
 
 /*------------------ */
-/*    pulse core showcase sektionen     */
+/*    pulse core showcase sektionen */
 /*-------------------*/
 
-
-/* ---------- VENSTRE KOLONNE ---------- */
-
 .watch-features {
-  background-color: var(--cream);
-  padding: 90px 60px;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 3rem;
+  background-color: var(--softIvory);
+  padding: 3rem;
   margin: 0 auto;
 
+}
+
+.watch-detail-section {
+  background-color: var(--softIvory);
+  padding: 3rem;
 }
 
 .watch-left header{ 
 margin-bottom: 30px;}
 
 #pulse-label {
-  font-size: 40px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  font-size: 1.75rem;
     white-space: nowrap;
-    color: var(--green);
+    color: var(--black);
     margin-bottom: 8px;
-    font-weight: 700;
+    font-weight: 500;
 }
 
-#uret-der {
-  font-size: 32px;
-  margin-bottom: 20px;
- white-space: nowrap;
+#pulse-label::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  margin-left: 0.5rem;
+  background-color: var(--black);
+}
+
+.core-accent {
+  color: var(--cyanBlue);
+}
+
+#watch-heading {
+  font-size: 2.25rem;
+  padding: 0.5rem 0;
+  margin-bottom: 1.25rem;
+  white-space: nowrap;
 }
 
 .intro {
-  font-size: 16px;
+  font-size: 1.1rem;
   font-weight: 500;
   margin-bottom: 150px;
   max-width: 400px;
-  color: var(--grey);
+  color: var(--steelGrey);
 }
 
 /* ---------- BILLEDET AF URENE ---------- */
+.watch-image {
+  margin-bottom: 0.25rem;
+}
+
 .watch-image img {
- width: 100%;
+  width: 100%;
   max-width: 680px;
+  height: 28rem;
   display: block;
-  box-shadow: 0 25px 50px rgba(158, 155, 155, 0.725);
+  margin-inline: auto;
+  object-fit: contain;
+  box-shadow: 0 1.5rem 3rem rgba(10, 14, 20, 0.18);
+}
+
+.watch-product-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  width: 100%;
+  max-width: none;
+}
+
+.watch-color-picker {
+  margin-left: 8rem;
+}
+
+.watch-color-label {
+  margin: 0 0 0.5rem;
+  color: var(--steelGrey);
+  font-weight: 600;
+}
+
+.watch-color-options {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.watch-color-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.25rem;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.watch-color-button::before {
+  content: "";
+  width: 1.8rem;
+  height: 1.8rem;
+  flex: 0 0 1.8rem;
+  border-radius: 50%;
+  background-color: var(--watch-swatch-color);
+  transition: outline-color 0.2s ease;
+}
+
+.watch-color-button span {
+  color: var(--steelGrey);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.watch-color-button[data-watch-color="black"] {
+  --watch-swatch-color: #202329;
+}
+
+.watch-color-button[data-watch-color="grey"] {
+  --watch-swatch-color: #9BA1A8;
+}
+
+.watch-color-button[data-watch-color="green"] {
+  --watch-swatch-color: #315C47;
+}
+
+.watch-color-button.is-selected::before,
+.watch-color-button[aria-pressed="true"]::before,
+.watch-color-button:focus::before {
+  outline: 0.15rem solid var(--electricLime);
+  outline-offset: 0;
+}
+
+.watch-buy-button:focus-visible {
+  outline: 0.15rem solid var(--deepBlue);
+  outline-offset: 0.2rem;
+}
+
+.watch-purchase {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.watch-price {
+  margin: 0;
+  color: var(--black);
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.watch-buy-button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999rem;
+  background-color: var(--electricLime);
+  color: var(--black);
+  font-weight: 700;
+  text-decoration: none;
 }
 
 /* ---------- HØJRE KOLONNE: -------- */
@@ -459,7 +579,7 @@ margin-bottom: 30px;}
   padding: 18px 0;
   border-bottom: 1px solid rgba(17, 17, 17, 0.1);
   line-height: 2;
-  color: var(--grey);
+  color: var(--steelGrey);
  }
 
 .feature-list li:first-child {
@@ -480,7 +600,7 @@ margin-bottom: 30px;}
 .more-features summary {
   cursor: pointer;
   font-weight: 700;
-  color: var(--green);
+  color: var(--deepGreen);
   font-size: 14px;
   list-style: none;
   padding: 16px 0;
@@ -494,12 +614,12 @@ margin-bottom: 30px;}
   content: "– ";
 }
 
-.more-features .feature-list li {
+.more-features .feature-liste li {
   font-size: 14px;
   margin-top: 15px;
 }
 
-.more-features .feature-list li h4 {
+.more-features .feature-liste li h4 {
   font-size: 14px; 
 }
 
@@ -519,7 +639,6 @@ background-color: var(--athleticNavy);
 width: calc(100% - 6rem);
 border-radius: 28px;
 padding: 115px 70px;
-margin: 50px;
 margin: 0 auto 5% auto;
   display: grid;
   grid-template-columns: 1fr auto;
@@ -805,7 +924,7 @@ display: grid;
     height: 85px;
   margin-bottom: 1rem;
 
-    background-color: var(--cream);
+    background-color: var(--softIvory);
     border-radius: 18px;
     display:flex;
    justify-content:center;
@@ -855,7 +974,6 @@ display: grid;
  .user-reviews {
     margin-left: 20px;
     font-size: 14px;
-    font-weight: 100;
     font-weight: bold;
     color: #5D636B;
 }
@@ -886,13 +1004,13 @@ height: auto;
   flex-direction: row-reverse;
     align-items: center;
     gap: 2rem;
-    color: var(--darkgrey);
+    color: var(--black);
     text-decoration: none;
     white-space: nowrap;
 }
 
 .download-link {
-    color: var(--darkgrey);
+  color: var(--black);
     text-decoration: none;
     font-size: 1.3rem;
     font-weight: 700;
