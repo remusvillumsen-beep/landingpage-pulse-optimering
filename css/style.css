@@ -404,6 +404,12 @@ header{
 
 .watch-detail-label {
   padding-bottom: 0.75rem;
+  font-weight: 500;
+  font-size: 1.5rem;
+  text-decoration: underline;
+  text-decoration-color: var(--deepBlue);
+  text-decoration-thickness: 0.1rem;
+  text-underline-offset: 0.25rem;
 }
 
 .watch-detail-section h2 {
