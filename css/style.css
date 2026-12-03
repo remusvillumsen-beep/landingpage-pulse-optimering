@@ -97,8 +97,8 @@ header{
   display:flex;
   flex-direction: row-reverse;
   align-items:center;
-  width: 22rem;
-  height: 2.5rem;
+  width: 32rem;
+  height: 3.25rem;
   overflow:hidden;
   background: white;
   border: 1px solid var(--neutralGrey);
@@ -107,6 +107,7 @@ header{
 
 .search-form input{
   flex: 1;
+  font-size: 1rem;
   min-width:0;
   height: 100%;
   border:0;
@@ -116,8 +117,8 @@ header{
 }
 
 .search-form button{
-  width: 3rem;
-  height: 3rem;
+  width: 3.25rem;
+  height: 3.25rem;
   border:0;
   border-radius: 50%;
   background: transparent;
@@ -128,11 +129,10 @@ header{
 }
 
 .search-form button img{
-  width: 1.5rem;
-  height: 1.5rem;
+  width: 1.75rem;
+  height: 1.75rem;
   object-fit: contain;
 }
-
 
 
 /*------    NAVIGATIONS MENU------*/
