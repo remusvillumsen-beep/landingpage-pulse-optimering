@@ -395,6 +395,23 @@ header{
 /*    pulse core showcase sektionen */
 /*-------------------*/
 
+.watch-detail-section {
+  background-color: var(--softIvory);
+  border-top: 0.125rem solid var(--steelGrey);
+  border-bottom: 0.125rem solid var(--neutralGrey);
+  padding: 3rem;
+}
+
+.watch-detail-label {
+  padding-bottom: 0.75rem;
+}
+
+.watch-detail-section h2 {
+  color: var(--deepBlue);
+  font-size: 2.5rem;
+  padding-bottom: 2rem;
+}
+
 .watch-features {
   background-color: var(--softIvory);
   padding: 3rem;
