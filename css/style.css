@@ -174,7 +174,6 @@ header{
     padding: 6rem 3.75rem;
 }
 
-
 /* Videoen */
 
 .hero-video {
@@ -185,8 +184,18 @@ header{
     object-fit: cover;
     z-index: 0;
     opacity: 0.9;
-    filter: blur(5px) saturate(0.7);
+    filter: blur(0.2) saturate(0.8) brightness(1.2);
 }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background:
+      linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, transparent 65%),
+      linear-gradient(to right, rgba(0, 0, 0, 0.90) 0%, rgba(0, 0, 0, 0.65) 55%, transparent 85%);
+    pointer-events: none;
+  }
 
 /* Boksen med alt teksten */
 .hero-content {
@@ -248,6 +257,7 @@ header{
   flex-direction: row;
   align-items:center;
   justify-content: center;
+  z-index: 2;
 }
 
 .hero-watches img {
@@ -260,33 +270,9 @@ header{
     transition: transform 0.6s ease, filter 0.6s ease;
 }
 
-.hero-watches img:nth-child(1) {
-    animation-delay: 0s;
-}
-
-.hero-watches img:nth-child(2) {
-    animation-delay: -1.05s;
-}
-
-.hero-watches img:nth-child(3) {
-    animation-delay: -2.1s;
-}
-
 .hero-watches img:hover {
     filter: drop-shadow(0 0.2rem 0.3rem var(--deepBlue));
 }
-
-@keyframes float-watch {
-    0%, 100% {
-        transform: translateY(0) rotate(-1deg);
-    }
-
-    50% {
-        transform: translateY(-0.7rem) rotate(1deg);
-    }
-}
-
-
 
 /*CTA KNAP*/
 
@@ -304,7 +290,6 @@ header{
 #cta-button:hover {
     filter: brightness(1.6);
 }
-
 
 
 /* ---------- FEATURE KORT ---------- */
@@ -360,9 +345,9 @@ header{
 }
 
 .feature-card {
-    flex: 0 0 72rem;
-    width: 72rem;
-    height: 38rem;
+    flex: 0 0 54rem;
+    width: 54rem;
+    height: 30rem;
     margin: 0;
     padding: 0;
     overflow: hidden;
@@ -389,7 +374,7 @@ header{
     margin: 25px auto;
     padding: 8px 12px;
 
-    border: 1.5px solid #477A00;
+    border: 1.5px solid var(--deepGreen);
     border-radius: 50px;
 }
 
@@ -407,6 +392,7 @@ header{
   width: 4rem;
     background-color: var(--electricLime);
 }
+
 
 
 
@@ -889,8 +875,6 @@ height: auto;
  background-color: var(--gradientgreen1);
  margin: 0;
 
-
- 
 
 display: flex;
  justify-content: space-between;
