@@ -311,6 +311,8 @@ header{
 
 .product-features{
   padding: 2.5rem 2.5rem;
+  border-top: 0.125rem solid var(--steelGrey);
+    border-bottom: 0.125rem solid var(--steelGrey);
 }
 
 .features-intro{
