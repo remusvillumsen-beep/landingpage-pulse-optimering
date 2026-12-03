@@ -394,8 +394,6 @@ header{
 }
 
 
-
-
 /*------------------ */
 /*    pulse core showcase sektionen     */
 /*-------------------*/
@@ -518,9 +516,11 @@ margin-bottom: 30px;}
 /* ---------- APP ---------- */
 
 .app-connect {
-background-color: var(--green);
+background-color: var(--athleticNavy);
+width: calc(100% - 6rem);
 border-radius: 28px;
 padding: 70px 60px;
+margin: 20px;
 max-width: 1300px;
 margin: 0 auto 5% auto;
   display: grid;
@@ -535,6 +535,7 @@ margin: 0 auto 5% auto;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  margin-left: 5rem;
 }
 
 /* bluetooth-ikonet */
@@ -543,15 +544,15 @@ margin: 0 auto 5% auto;
   align-items: center;
   gap: 8px;
 
-  font-size: 14px;
+  font-size: 0.75rem;
   font-weight: 600;
-  color: var(--cream);
+  color: var(--black);
 
-  background-color: rgba(247, 247, 220, 0.15);
-  padding: 8px 16px;
-  border-radius: 100px;   
+  background-color: var(--cyanBlue);
+  padding: 5px 16px;
+  border-radius: 100px;  
 
-  margin: 0 0 22px 0;
+  margin: 1.5rem 0 1.5rem 0;
 }
 
 .bluetooth-icon {
@@ -560,25 +561,24 @@ margin: 0 auto 5% auto;
   object-fit: contain;
 }
 
-.app-connect-tekst h3 {
-  color: var(--cream);
-  font-size: 32px;
-  margin-bottom: 26px;
+.app-connect-text h3 {
+  color: var(--softIvory);
+  font-size: 1.3rem;
+  font-weight: 600;
   max-width: 380px;
 }
 
 .download-button-app:hover {
-text-decoration: underline;
+filter: brightness(1.5);
 }
 
 .download-button-app {
   display: inline-block;
-  background-color: var(--cream);
-  color: var(--green);
+  background-color: var(--electricLime);
+  color: var(--black);
 
-  padding: 16px 34px;
+  padding: 5px 34px;
   border-radius: 100px;
-
   font-weight: 700;
   font-size: 15px;
   text-decoration: none;
