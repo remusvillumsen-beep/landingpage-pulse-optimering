@@ -36,10 +36,10 @@ function visKort() {
     <div class="kort-navigation">
         <button id="forrigeKort">‹</button>
         <div class="kort-prikker">
-            ${kort.map((element, index) => `
-                <span class="${index === valgtKort ? "aktiv-prik" : ""}"></span>
-            `).join("")}
-        </div>
+    ${kort.map((element, index) => `
+        <span class="${index === valgtKort ? "aktiv-prik" : ""}"></span>
+    `).join("")}
+    </div>
         <button id="naesteKort">›</button>
     </div>
 `;
