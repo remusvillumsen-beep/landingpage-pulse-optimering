@@ -448,21 +448,6 @@ margin-bottom: 30px;}
   color: var(--steelGrey);
 }
 
-/* ---------- BILLEDET AF URENE ---------- */
-.watch-image {
-  margin-bottom: 0.25rem;
-}
-
-.watch-image img {
-  width: 100%;
-  max-width: 680px;
-  height: 28rem;
-  display: block;
-  margin-inline: auto;
-  object-fit: contain;
-  box-shadow: 0 1.5rem 3rem rgba(10, 14, 20, 0.18);
-}
-
 .watch-product-controls {
   display: flex;
   justify-content: space-between;
@@ -486,52 +471,6 @@ margin-bottom: 30px;}
   display: flex;
   align-items: center;
   gap: 0.75rem;
-}
-
-.watch-color-button {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.25rem;
-  border: 0;
-  background: transparent;
-  cursor: pointer;
-}
-
-.watch-color-button::before {
-  content: "";
-  width: 1.8rem;
-  height: 1.8rem;
-  flex: 0 0 1.8rem;
-  border-radius: 50%;
-  background-color: var(--watch-swatch-color);
-  transition: outline-color 0.2s ease;
-}
-
-.watch-color-button span {
-  color: var(--steelGrey);
-  font-size: 0.8rem;
-  white-space: nowrap;
-}
-
-.watch-color-button[data-watch-color="black"] {
-  --watch-swatch-color: #202329;
-}
-
-.watch-color-button[data-watch-color="grey"] {
-  --watch-swatch-color: #9BA1A8;
-}
-
-.watch-color-button[data-watch-color="green"] {
-  --watch-swatch-color: #315C47;
-}
-
-.watch-color-button.is-selected::before,
-.watch-color-button[aria-pressed="true"]::before,
-.watch-color-button:focus::before {
-  outline: 0.15rem solid var(--electricLime);
-  outline-offset: 0;
 }
 
 .watch-buy-button:focus-visible {
