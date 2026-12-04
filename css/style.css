@@ -544,7 +544,42 @@ body > header {
   font-size: 2.5rem;
   padding-bottom: 2rem;
 }
+.kategori-knapper {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0;
+}
 
+.kategori-knapper button {
+    padding: 18px 30px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#body {
+    background-color: #DDF3F8;
+}
+
+#training {
+    background-color: #d8f7d8;
+}
+
+#smart {
+    background-color: #FCE8D8;
+}
+
+#design {
+    background-color: #e8e9e5;
+}
+
+.kategori-knapper button.active {
+    outline: 4px solid #B5F000;
+}
 
 
 /* ---------- APP ---------- */
