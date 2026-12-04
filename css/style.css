@@ -383,7 +383,7 @@ body > header {
 }
 
 .watch-showcase-details header {
-  margin-bottom: 30px;
+  margin-bottom: 0.75rem;
 }
 
 #pulse-label {
@@ -418,7 +418,7 @@ body > header {
 .intro {
   font-size: 1.1rem;
   font-weight: 500;
-  margin-bottom: 150px;
+  margin-bottom: 1rem;
   max-width: 400px;
   color: var(--steelGrey);
 }
@@ -431,19 +431,20 @@ body > header {
   width: 100%;
 }
 
-.watch-color-picker {
-  margin-left: 8rem;
-}
 
 .watch-color-label {
-  margin: 0 0 0.5rem;
-  color: var(--steelGrey);
+  margin: 0 0 1.5rem;
+  color: var(--black);
   font-weight: 600;
+  font-size: 1.5rem;
+
 }
 
 .watch-color-options {
   display: flex;
   align-items: center;
+  justify-content: center;
+  text-align: center;
   gap: 0.75rem;
 }
 
@@ -471,6 +472,52 @@ body > header {
   text-decoration: none;
 }
 
+.watch-image img {
+  width: 100%;
+  max-width: 680px;
+  height: 34rem
+};
+
+.watch-color-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.watch-color-button {
+  width: 1.8rem;
+  height: 1.8rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.watch-color-button.is-selected {
+  outline: 0.15rem solid var(--electricLime);
+  outline-offset: 0;
+}
+
+.watch-color-option:nth-child(1) .watch-color-button {
+  background-color: #202329;
+}
+
+.watch-color-option:nth-child(2) .watch-color-button {
+  background-color: #9BA1A8;
+}
+
+.watch-color-option:nth-child(3) .watch-color-button {
+  background-color: #315C47;
+}
+
+.watch-color-option p {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  margin-top: 0.5rem;
+}
 
 /* Watch details section */
 
