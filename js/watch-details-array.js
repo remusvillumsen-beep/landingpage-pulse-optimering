@@ -10,21 +10,21 @@ const categories = {
         subtitle: "Følg med i din puls hele dagen",
         description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
         benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-        image: "pulsmaaling-image.png"
+        image: "img/pulsmaaling-image.png"
       },
       {
         title: "Pulsmåling",
         subtitle: "Følg med i din puls hele dagen",
         description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
         benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-        image: "pulsmaaling-image.png"
+        image: "img/pulsmaaling-image.png"
       },
       {
         title: "Pulsmåling",
         subtitle: "Følg med i din puls hele dagen",
         description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
         benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-        image: "pulsmaaling-image.png"
+        image: "img/pulsmaaling-image.png"
       }
     ]
   },
@@ -36,28 +36,28 @@ const categories = {
       subtitle: "Følg med i din puls hele dagen",
       description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
       benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-      image: "pulsmaaling-image.png"
+      image: "img/pulsmaaling-image.png"
     },
     {
       title: "Pulsmåling",
       subtitle: "Følg med i din puls hele dagen",
       description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
       benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-      image: "pulsmaaling-image.png"
+      image: "img/pulsmaaling-image.png"
     },
     {
       title: "Pulsmåling",
       subtitle: "Følg med i din puls hele dagen",
       description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
       benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-      image: "pulsmaaling-image.png"
+      image: "img/pulsmaaling-image.png"
     },
     {
       title: "Pulsmåling",
       subtitle: "Følg med i din puls hele dagen",
       description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
       benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-      image: "pulsmaaling-image.png"
+      image: "img/pulsmaaling-image.png"
     }
   ]
 },
@@ -69,28 +69,28 @@ smart: {
       subtitle: "Følg med i din puls hele dagen",
       description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
       benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-      image: "pulsmaaling-image.png"
+      image: "img/pulsmaaling-image.png"
     },
     {
       title: "Pulsmåling",
       subtitle: "Følg med i din puls hele dagen",
       description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
       benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-      image: "pulsmaaling-image.png"
+      image: "img/pulsmaaling-image.png"
     },
     {
       title: "Pulsmåling",
       subtitle: "Følg med i din puls hele dagen",
       description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
       benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-      image: "pulsmaaling-image.png"
+      image: "img/pulsmaaling-image.png"
     },
     {
       title: "Pulsmåling",
       subtitle: "Følg med i din puls hele dagen",
       description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
       benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-      image: "pulsmaaling-image.png"
+      image: "img/pulsmaaling-image.png"
     }
   ]
 },
@@ -102,21 +102,21 @@ design: {
       subtitle: "Følg med i din puls hele dagen",
       description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
       benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-      image: "pulsmaaling-image.png"
+      image: "img/pulsmaaling-image.png"
     },
     {
       title: "Pulsmåling",
       subtitle: "Følg med i din puls hele dagen",
       description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
       benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-      image: "pulsmaaling-image.png"
+      image: "img/pulsmaaling-image.png"
     },
     {
       title: "Pulsmåling",
       subtitle: "Følg med i din puls hele dagen",
       description: "PULSE Core måler automatisk din puls, både når du træner og i løbet af dagen. På den måde kan du nemt følge med i din puls og se, hvordan din krop reagerer på din aktivitet.",
       benefit: "Med PULSE Core har du altid din pulsmåling lige ved hånden. Du får et bedre overblik over din aktivitet og kan lettere følge med i din udvikling.",
-      image: "pulsmaaling-image.png"
+      image: "img/pulsmaaling-image.png"
     }
   ]
 }
