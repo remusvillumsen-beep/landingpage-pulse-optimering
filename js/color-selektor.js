@@ -14,3 +14,6 @@ const watchOptions = [
         image: "img/ur-groen.svg"
     }
 ];
+
+const imageContainer = document.querySelector("#watch-image-container");
+const colorContainer = document.querySelector(".watch-color-options");
