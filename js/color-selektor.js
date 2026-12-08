@@ -1,3 +1,4 @@
+
 "use strict";
 
 const watchOptions = [
@@ -18,43 +19,34 @@ const watchOptions = [
 const imageContainer = document.querySelector("#watch-image-container");
 const colorContainer = document.querySelector(".watch-color-options");
 
-
-const watchImage = document.createElement("img");
-watchImage.src = watchOptions[0].image;
-imageContainer.appendChild(watchImage);
-
+imageContainer.innerHTML = `
+    <img src="${watchOptions[0].image}" alt="PULSE Core smartwatch">
+`;
 
 watchOptions.forEach(function(option) {
+    colorContainer.innerHTML += `
+        <div class="watch-color-option">
+            <button class="watch-color-button" aria-pressed="false"></button>
+            <p>${option.name}</p>
+        </div>
+    `;
+});
 
-    const colorOption = document.createElement("div");
-    const colorButton = document.createElement("button");
-    const colorName = document.createElement("p");
+const allColorButtons = document.querySelectorAll(".watch-color-button");
 
-    colorOption.classList.add("watch-color-option");
-    colorButton.classList.add("watch-color-button");
-
-
-    colorButton.addEventListener("click", function() {
-
-        const allColorButtons = document.querySelectorAll(".watch-color-button");
+allColorButtons.forEach(function(button, index) {
+    button.addEventListener("click", function() {
 
         allColorButtons.forEach(function(button) {
             button.classList.remove("is-selected");
             button.setAttribute("aria-pressed", "false");
         });
 
-        colorButton.classList.add("is-selected");
-        colorButton.setAttribute("aria-pressed", "true");
+        button.classList.add("is-selected");
+        button.setAttribute("aria-pressed", "true");
 
-        watchImage.src = option.image;
+        imageContainer.innerHTML = `
+            <img src="${watchOptions[index].image}" alt="PULSE Core smartwatch">
+        `;
     });
-
-    colorName.textContent = option.name;
-
-    colorButton.setAttribute("aria-pressed", "false");
-
-    colorOption.appendChild(colorButton);
-    colorOption.appendChild(colorName);
-
-    colorContainer.appendChild(colorOption);
 });
